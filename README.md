@@ -1,17 +1,30 @@
-# mobile
+# TaskFlow PRO - App Móvil
 
-A new Flutter project.
+[![Flutter](https://img.shields.io/badge/Flutter-3.29-blue)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-3.11-lightblue)](https://dart.dev)
+[![Platform](https://img.shields.io/badge/Platform-iOS%20%7C%20Android%20%7C%20Web-green)](https://flutter.dev)
 
-## Getting Started
+App móvil de gestión de tareas desarrollada con **Flutter**, conectada a un backend con autenticación JWT.
 
-This project is a starting point for a Flutter application.
+## 📱 Características
 
-A few resources to get you started if this is your first Flutter project:
+- ✅ Login y registro de usuarios
+- ✅ Lista de tareas con prioridades
+- ✅ Crear nuevas tareas
+- ✅ Marcar tareas como completadas (checkbox)
+- ✅ Eliminar tareas
+- ✅ Interfaz moderna con Material Design
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🛠️ Tecnologías
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Flutter** - Framework UI
+- **HTTP** - Cliente para peticiones API
+- **JWT** - Autenticación con tokens
+
+## 🚀 Instalación
+
+```bash
+git clone https://github.com/Tonystylex17-09/taskflow-pro-mobile.git
+cd taskflow-pro-mobile
+flutter pub get
+flutter run -d chrome
